@@ -17,15 +17,38 @@ The goal was to go beyond just making charts — I wanted the dashboard to actua
 
 ## Dashboard Overview
 
-**KPI Cards** — Total Revenue, Total Profit, Total Orders, and Profit Margin % are shown at the top so the most important numbers are visible immediately.
+**KPI Cards** — Total Revenue, Total Profit, and Total Orders are shown at the top so the most important numbers are visible immediately.
 
-**Category Analysis** — A breakdown of how each category (Technology, Furniture, Office Supplies, Apparel) contributes to overall revenue and profit. Helped me spot that some categories have high sales but surprisingly thin margins.
+**Category Analysis** — A breakdown of how each category (Technology, Furniture, Office Supplies) contributes to overall revenue and profit. Helped me spot that some categories have high sales but surprisingly thin margins.
 
-**Region-wise Sales** — Compared performance across North, South, East, and West regions. Useful for understanding where the business is strong and where there might be room to grow.
+**Sub-Category Drill-down** — Detailed view of performance by sub-category (Storage, Binders, Appliances, Paper, etc.), enabling granular analysis beyond top-level category groupings.
 
-**Monthly Trend** — A line chart showing sales across all 12 months with drill-down by quarter. You can clearly see which months spike and which ones dip.
+**Region-wise Sales** — Compared performance across West, East, Central, and South regions. Useful for understanding where the business is strong and where there might be room to grow.
 
-**Interactive Slicers** — Filters for Region, Category, and Order Date. All visuals update together when you apply a filter, which makes exploration much faster.
+**Monthly Trend** — A line chart showing sales across all order dates with drill-down capability. You can clearly see which periods spike and which ones dip.
+
+**Interactive Slicers** — Filters for Category, Region, and Order Date. All visuals update together when you apply a filter, which makes exploration much faster.
+
+---
+
+## Key Business Insights
+
+These are the actual findings I drew from exploring the dashboard:
+
+**1. West region leads in sales volume**
+The West region recorded the highest sum of sales, followed closely by East. South trailed significantly, suggesting potential for targeted growth campaigns or redistribution of sales effort in that region.
+
+**2. Storage and Binders drive Office Supplies revenue**
+Within Office Supplies, Storage and Binders are the top sub-categories by revenue, while smaller items like Fasteners and Labels contribute minimally. Inventory and marketing focus should prioritize these high-performing sub-categories.
+
+**3. Sales spikes are irregular, not seasonal**
+The order-date trend line shows sharp but inconsistent spikes, with most periods hovering near baseline. This suggests sales are driven by bulk orders or promotions rather than steady daily volume — a pattern worth investigating for demand planning.
+
+**4. Granular filtering exposes thin-margin transactions**
+With slicers applied to specific segments, total orders can drop to single digits with very low profit values. This highlights how granular filtering reveals thin-margin, low-volume transactions that can skew averages if not segmented properly.
+
+**5. Category-level profit tracking is essential**
+The gap between total sales and profit varies heavily by category. Technology typically carries higher margins than Furniture, making category-level profit monitoring critical for accurate business performance assessment.
 
 ---
 
@@ -43,17 +66,10 @@ The goal was to go beyond just making charts — I wanted the dashboard to actua
 - Data cleaning took longer than I expected. There were formatting issues in the date column that broke the time intelligence functions until I fixed them in Power Query.
 - Choosing the right visual for each question matters. I initially used a table for the regional breakdown but switching to a bar chart made the difference much more obvious.
 - Cross-filtering between visuals is one of Power BI's most useful features — once I set it up properly, the whole dashboard felt much more interactive and alive.
+- Filtering to a single category reveals edge cases (very small orders, outlier margins) that are invisible in the aggregate view — important for realistic business analysis.
 
 ---
 
-## How to run it
-
-1. Download the `.pbix` file
-2. Open it in Power BI Desktop
-3. If the data doesn't load, go to Transform Data → Data Source Settings and update the path to the CSV file
-4. Use the slicers on the left to filter by region, category, or date
-
----
 
 ## Files
 
@@ -67,9 +83,8 @@ The goal was to go beyond just making charts — I wanted the dashboard to actua
 
 ## About me
 
-I'm a fresher currently building my skills in data analytics and business intelligence. This project helped me get hands-on experience with Power BI, DAX, and thinking about data from a business perspective rather than just a technical one.
+I'm  building my skills in data analytics and business intelligence. This project helped me get hands-on experience with Power BI, DAX, and thinking about data from a business perspective rather than just a technical one.
 
 Feel free to connect or share feedback — always looking to improve.
 
 **GitHub:** [sshubhi3](https://github.com/sshubhi3)
-
